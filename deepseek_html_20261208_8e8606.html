@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English with [Твоё имя] | Методические материалы</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            color: #fff;
+            margin-bottom: 50px;
+            max-width: 800px;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        header p {
+            font-size: 1.15rem;
+            opacity: 0.95;
+            line-height: 1.6;
+        }
+
+        .modules {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            max-width: 900px;
+            width: 100%;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 20px;
+            padding: 40px 30px;
+            width: 320px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.35);
+        }
+
+        .card .badge {
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #764ba2;
+            background: #f0eaff;
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            font-size: 1.9rem;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            font-size: 1rem;
+            color: #666;
+            line-height: 1.5;
+            margin-bottom: 25px;
+        }
+
+        .card .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: opacity 0.2s;
+        }
+
+        .card:hover .btn {
+            opacity: 0.9;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            margin-top: 70px;
+            width: 100%;
+            max-width: 900px;
+            color: rgba(255,255,255,0.9);
+            text-align: center;
+        }
+
+        .contacts {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 22px;
+            background: rgba(255,255,255,0.15);
+            border: 1px solid rgba(255,255,255,0.35);
+            border-radius: 30px;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: background 0.2s, transform 0.2s;
+            backdrop-filter: blur(6px);
+        }
+
+        .contact-btn:hover {
+            background: rgba(255,255,255,0.28);
+            transform: translateY(-2px);
+        }
+
+        .contact-btn svg {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+        }
+
+        .contacts-title {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            opacity: 0.7;
+            margin-bottom: 12px;
+        }
+
+        .copyright {
+            font-size: 0.85rem;
+            opacity: 0.75;
+            line-height: 1.5;
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 2rem; }
+            .card { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>English with [Твоё имя]</h1>
+        <p>Методические материалы, лексика, грамматика и полезные советы для учеников и их родителей.<br>Всё, что нужно для работы с учебником — в одном месте.</p>
+    </header>
+
+    <main class="modules">
+        <a href="spotlight-2/index.html" class="card">
+            <span class="badge">2 класс</span>
+            <h2>Spotlight 2</h2>
+            <p>Лексика, грамматика, реплики и советы по каждому модулю учебника.</p>
+            <span class="btn">Перейти к модулям</span>
+        </a>
+
+        <a href="spotlight-3/index.html" class="card">
+            <span class="badge">3 класс</span>
+            <h2>Spotlight 3</h2>
+            <p>Лексика, грамматика, реплики и советы по каждому модулю учебника.</p>
+            <span class="btn">Перейти к модулям</span>
+        </a>
+    </main>
+
+    <footer>
+        <div class="contacts-title">Связаться с автором</div>
+
+        <div class="contacts">
+            <a href="https://t.me/ТВОЙ_НИК" target="_blank" rel="noopener" class="contact-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M9.04 15.47l-.38 5.37c.54 0 .78-.23 1.06-.51l2.54-2.44 5.27 3.86c.97.53 1.66.25 1.92-.9L22.9 4.83c.31-1.43-.52-1.99-1.46-1.64L2.4 10.32c-1.4.54-1.38 1.32-.24 1.67l4.87 1.52L18.3 6.5c.53-.35 1.02-.16.62.19L9.04 15.47z"/>
+                </svg>
+                Telegram
+            </a>
+
+            <a href="https://max.ru/ТВОЙ_ID" target="_blank" rel="noopener" class="contact-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.48 2 2 6.03 2 11c0 2.6 1.24 4.93 3.23 6.53L4.5 22l4.9-2.15c.84.18 1.71.28 2.6.28 5.52 0 10-4.03 10-9S17.52 2 12 2zm1.9 12.2l-2.4-2.5-4.6 2.5 5.1-5.4 2.45 2.5 4.55-2.5-5.1 5.4z"/>
+                </svg>
+                MAX
+            </a>
+        </div>
+
+        <div class="copyright">
+            &copy; 2025 English with [Твоё имя]. Учебные материалы по УМК «Spotlight».
+        </div>
+    </footer>
+
+</body>
+</html>
